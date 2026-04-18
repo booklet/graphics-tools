@@ -23,7 +23,7 @@
     "booklet/utils": "dev-master"
   },
   "require-dev": {
-    "phpunit/phpunit": "^6"
+    "phpunit/phpunit": "^12"
   },
   "autoload": {
     "psr-4": {
